@@ -37,4 +37,6 @@ export const hostedRoutes: HostedRoute[] = [
   { slug: "uk/demo", href: "https://nordlys-uk-demo.vercel.app/uk/demo/" },
   // Next.js basePath is /uk (the UK accounting app), so its pages and /uk/_next assets live under the slug.
   { slug: "uk", href: "https://uk-sable.vercel.app/uk/" },
+  // Next.js basePath is /eden, so its pages and /eden/_next assets live under the slug.
+  { slug: "eden", href: "https://eden-cyan.vercel.app/eden/" },
 ];

@@ -25,6 +25,7 @@ const NORDLYS_PREFIXES = [
   "/hireme",
   "/rentobile",
   "/uk",
+  "/eden",
 ];
 
 /** Public paths that only Dr. Niveen uses on this domain (root-relative build). */
