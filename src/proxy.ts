@@ -25,6 +25,7 @@ const NORDLYS_PREFIXES = [
   "/hireme",
   "/rentobile",
   "/uk",
+  "/stroll",
   "/eden",
 ];
 
